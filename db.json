@@ -1,0 +1,252 @@
+{
+  "tags": [
+    {
+      "id": "t-casa",
+      "name": "Casa",
+      "parentId": null
+    },
+    {
+      "id": "t-utenze",
+      "name": "Utenze",
+      "parentId": "t-casa"
+    },
+    {
+      "id": "t-manutenzione",
+      "name": "Manutenzione",
+      "parentId": "t-casa"
+    },
+    {
+      "id": "t-trasporti",
+      "name": "Trasporti",
+      "parentId": null
+    },
+    {
+      "id": "t-auto",
+      "name": "Manutenzione auto",
+      "parentId": "t-trasporti"
+    },
+    {
+      "id": "t-carburante",
+      "name": "Carburante",
+      "parentId": "t-trasporti"
+    },
+    {
+      "id": "t-sport",
+      "name": "Sport",
+      "parentId": null
+    },
+    {
+      "id": "t-alimentari",
+      "name": "Alimentari",
+      "parentId": null
+    },
+    {
+      "id": "t-lavoro",
+      "name": "Lavoro",
+      "parentId": null
+    },
+    {
+      "id": "t-stipendio",
+      "name": "Stipendio",
+      "parentId": "t-lavoro"
+    },
+    {
+      "id": "t-svago",
+      "name": "Svago",
+      "parentId": null
+    }
+  ],
+  "movements": [
+    {
+      "id": "m-01",
+      "description": "Stipendio aprile",
+      "type": "income",
+      "amount": 1900,
+      "date": "2026-04-27",
+      "tagIds": [
+        "t-stipendio"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-02",
+      "description": "Stipendio maggio",
+      "type": "income",
+      "amount": 1900,
+      "date": "2026-05-27",
+      "tagIds": [
+        "t-stipendio"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-03",
+      "description": "Bolletta luce",
+      "type": "expense",
+      "amount": 84.5,
+      "date": "2026-04-10",
+      "tagIds": [
+        "t-utenze"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-04",
+      "description": "Bolletta gas",
+      "type": "expense",
+      "amount": 62.3,
+      "date": "2026-05-08",
+      "tagIds": [
+        "t-utenze"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-05",
+      "description": "Spesa supermercato",
+      "type": "expense",
+      "amount": 132.4,
+      "date": "2026-05-15",
+      "tagIds": [
+        "t-alimentari"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-06",
+      "description": "Spesa supermercato",
+      "type": "expense",
+      "amount": 96.8,
+      "date": "2026-06-03",
+      "tagIds": [
+        "t-alimentari"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-07",
+      "description": "Abbonamento palestra",
+      "type": "expense",
+      "amount": 45,
+      "date": "2026-06-01",
+      "tagIds": [
+        "t-sport"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-08",
+      "description": "Tagliando auto",
+      "type": "expense",
+      "amount": 250,
+      "date": "2026-05-20",
+      "tagIds": [
+        "t-auto"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-09",
+      "description": "Benzina",
+      "type": "expense",
+      "amount": 60,
+      "date": "2026-06-07",
+      "tagIds": [
+        "t-carburante"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-10",
+      "description": "Cinema",
+      "type": "expense",
+      "amount": 25,
+      "date": "2026-06-06",
+      "tagIds": [
+        "t-svago"
+      ],
+      "scheduled": false
+    },
+    {
+      "id": "m-11",
+      "description": "Stipendio giugno",
+      "type": "income",
+      "amount": 1900,
+      "date": "2026-06-27",
+      "tagIds": [
+        "t-stipendio"
+      ],
+      "scheduled": true
+    },
+    {
+      "id": "m-12",
+      "description": "Bolletta luce (stimata)",
+      "type": "expense",
+      "amount": 80,
+      "date": "2026-07-10",
+      "tagIds": [
+        "t-utenze"
+      ],
+      "scheduled": true
+    }
+  ],
+  "budgets": [
+    {
+      "id": "b-01",
+      "tagId": "t-alimentari",
+      "year": 2026,
+      "month": 6,
+      "expectedExpense": 400,
+      "expectedIncome": 0
+    },
+    {
+      "id": "b-02",
+      "tagId": "t-casa",
+      "year": 2026,
+      "month": null,
+      "expectedExpense": 2400,
+      "expectedIncome": 0
+    },
+    {
+      "id": "b-03",
+      "tagId": null,
+      "year": 2026,
+      "month": null,
+      "expectedExpense": 18000,
+      "expectedIncome": 24000
+    }
+  ],
+  "deadlines": [
+    {
+      "id": "d-01",
+      "description": "Bollo auto",
+      "amount": 180,
+      "dueDate": "2026-06-30",
+      "tagIds": [
+        "t-trasporti"
+      ],
+      "paid": false
+    },
+    {
+      "id": "d-02",
+      "description": "Assicurazione casa",
+      "amount": 240,
+      "dueDate": "2026-07-15",
+      "tagIds": [
+        "t-casa"
+      ],
+      "paid": false
+    },
+    {
+      "id": "d-03",
+      "description": "TARI prima rata",
+      "amount": 110,
+      "dueDate": "2026-05-31",
+      "tagIds": [
+        "t-casa"
+      ],
+      "paid": true
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

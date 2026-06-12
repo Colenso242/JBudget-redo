@@ -1,4 +1,36 @@
-# Jbudget
+# JBudget — Bilancio familiare
+
+Applicazione Angular + TypeScript per la gestione del budget familiare:
+
+- **Movimenti**: inserimento e consultazione di entrate/uscite con tag/categorie
+  gerarchiche, movimenti programmati e caricamento di piani di ammortamento
+  (rate suddivise in quota capitale e interessi, metodo francese).
+- **Categorie**: gestione gerarchica dei tag (sottocategorie illimitate).
+- **Budget**: spese e ricavi previsti per periodo (mese o anno) e per categoria,
+  con confronto rispetto ai movimenti effettivi.
+- **Scadenzario**: spese future con scadenza; il pagamento genera automaticamente
+  il movimento corrispondente.
+- **Statistiche**: uscite per categoria, confronto tra periodi e andamento
+  mensile del bilancio (Chart.js).
+
+## Architettura
+
+- Angular 22 standalone components, state management con **signal store services**
+  (`src/app/stores/`), UI **Angular Material**, grafici **ng2-charts/Chart.js**.
+- Persistenza su backend REST mock (**json-server**, file `db.json`) tramite
+  `ApiService` (`src/app/services/api.service.ts`).
+
+## Avvio
+
+```bash
+npm install
+npm run dev    # avvia json-server (porta 3000) + dev server Angular (porta 4200)
+```
+
+Poi apri `http://localhost:4200/`. In alternativa, avvia i due processi
+separatamente con `npm run api` e `npm start`.
+
+---
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.0.1.
 
